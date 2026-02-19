@@ -141,7 +141,10 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         return rowsAffected;
     }
 
-    // DELETE - Delete an Apartment by ID
+    /**
+     * DELETE operation - Remove an apartment from the database by ID
+     * @param apartmentId The ID of the apartment to delete
+     */
     public void deleteApartment(Integer apartmentId) {
         SQLiteDatabase db = this.getWritableDatabase();
         db.delete(TABLE_NAME, COLUMN_ID + "=?", new String[]{String.valueOf(apartmentId)});
