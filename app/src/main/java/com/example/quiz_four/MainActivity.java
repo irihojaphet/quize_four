@@ -307,6 +307,9 @@ public class MainActivity extends AppCompatActivity {
         editLocation.setText("");
     }
 
+    /**
+     * Clears all input fields in the update form
+     */
     private void clearUpdateFields() {
         editApartmentIdUpdate.setText("");
         editUnitNumberUpdate.setText("");
