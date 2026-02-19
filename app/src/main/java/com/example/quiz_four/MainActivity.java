@@ -208,6 +208,10 @@ public class MainActivity extends AppCompatActivity {
         txtResults.setText(result.toString());
     }
 
+    /**
+     * Updates an existing apartment record
+     * Requires apartment ID and updated field values
+     */
     private void updateApartment() {
         String idStr = editApartmentIdUpdate.getText().toString().trim();
         if (idStr.isEmpty()) {
