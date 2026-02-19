@@ -95,7 +95,11 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         return apartmentList;
     }
 
-    // READ - Get a single Apartment by ID
+    /**
+     * READ operation - Retrieve a single apartment by ID
+     * @param apartmentId The ID of the apartment to retrieve
+     * @return Apartment object if found, null otherwise
+     */
     public Apartment getApartmentById(Integer apartmentId) {
         SQLiteDatabase db = this.getReadableDatabase();
         Cursor cursor = db.query(TABLE_NAME,
