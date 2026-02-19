@@ -267,6 +267,10 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
+    /**
+     * Deletes an apartment from the database
+     * Requires apartment ID for deletion
+     */
     private void deleteApartment() {
         String idStr = editDeleteId.getText().toString().trim();
         if (idStr.isEmpty()) {
