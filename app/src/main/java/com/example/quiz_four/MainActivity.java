@@ -126,6 +126,10 @@ public class MainActivity extends AppCompatActivity {
         editDeleteId.setText("");
     }
 
+    /**
+     * Creates a new apartment record in the database
+     * Validates input fields before insertion
+     */
     private void createApartment() {
         String unitNumber = editUnitNumber.getText().toString().trim();
         String squareFootageStr = editSquareFootage.getText().toString().trim();
