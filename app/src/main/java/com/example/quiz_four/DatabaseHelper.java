@@ -45,7 +45,11 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         onCreate(db);
     }
 
-    // CREATE - Insert a new Apartment
+    /**
+     * CREATE operation - Insert a new Apartment into the database
+     * @param apartment The apartment object to insert
+     * @return The row ID of the newly inserted apartment, or -1 if an error occurred
+     */
     public long insertApartment(Apartment apartment) {
         SQLiteDatabase db = this.getWritableDatabase();
         ContentValues values = new ContentValues();
