@@ -67,7 +67,10 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         return id;
     }
 
-    // READ - Get all Apartments
+    /**
+     * READ operation - Retrieve all apartments from the database
+     * @return List of all Apartment objects in the database
+     */
     public List<Apartment> getAllApartments() {
         List<Apartment> apartmentList = new ArrayList<>();
         String selectQuery = "SELECT * FROM " + TABLE_NAME;
