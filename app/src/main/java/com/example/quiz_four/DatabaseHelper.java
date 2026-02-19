@@ -121,7 +121,11 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         return apartment;
     }
 
-    // UPDATE - Update an existing Apartment
+    /**
+     * UPDATE operation - Update an existing apartment in the database
+     * @param apartment The apartment object with updated values
+     * @return Number of rows affected (should be 1 if successful)
+     */
     public int updateApartment(Apartment apartment) {
         SQLiteDatabase db = this.getWritableDatabase();
         ContentValues values = new ContentValues();
