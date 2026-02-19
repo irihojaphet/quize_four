@@ -91,6 +91,9 @@ public class MainActivity extends AppCompatActivity {
         btnConfirmDelete.setOnClickListener(v -> deleteApartment());
     }
 
+    /**
+     * Hides all form views to show only results
+     */
     private void hideAllForms() {
         formCreate.setVisibility(View.GONE);
         formUpdate.setVisibility(View.GONE);
