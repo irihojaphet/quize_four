@@ -295,6 +295,9 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
+    /**
+     * Clears all input fields in the create form
+     */
     private void clearCreateFields() {
         editUnitNumber.setText("");
         editSquareFootage.setText("");
