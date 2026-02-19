@@ -180,6 +180,10 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
+    /**
+     * Reads all apartments from database and displays them
+     * Updates the results TextView with apartment details
+     */
     private void readAllApartments() {
         List<Apartment> apartmentList = databaseHelper.getAllApartments();
         StringBuilder result = new StringBuilder();
