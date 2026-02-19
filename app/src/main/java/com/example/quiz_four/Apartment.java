@@ -2,6 +2,10 @@ package com.example.quiz_four;
 
 import java.io.Serializable;
 
+/**
+ * Apartment model class representing apartment entity
+ * Implements Serializable for passing between activities
+ */
 public class Apartment implements Serializable {
     private Integer apartmentId;
     private String unitNumber;
